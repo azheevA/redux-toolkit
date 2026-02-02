@@ -2,12 +2,12 @@ import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
 import AppRouter from "./AppRouter";
+import { Cart } from "./cart/cart";
 
 function App() {
   return (
-    <>
-      <AppRouter />
-      <div>
+    <div className="w-3xl">
+      <div className="flex flex-row justify-center gap-5 mb-5 mt-3">
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
@@ -21,10 +21,13 @@ function App() {
           Edit <code>src/App.tsx</code> and save to test HMR
         </p>
       </div>
+      <Cart />
+      <AppRouter />
+
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
-    </>
+    </div>
   );
 }
 

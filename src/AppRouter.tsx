@@ -1,6 +1,7 @@
 import { Link, Route, Routes } from "react-router-dom";
 import { UserList } from "./components/Users/UserList";
 import Counter from "./components/counter/counter";
+import { ProductList } from "./components/products/productList";
 
 export default function AppRouter() {
   const navLinkStyle =
@@ -16,12 +17,15 @@ export default function AppRouter() {
         <Link to="/users" className={navLinkStyle}>
           Users
         </Link>
+        <Link to="/products" className={navLinkStyle}>
+          Products
+        </Link>
       </nav>
-
       <nav className="container mx-auto px-4">
         <Routes>
           <Route path="/" element={<Counter />} />
           <Route path="/users" element={<UserList />} />
+          <Route path="/products" element={<ProductList />} />
           <Route
             path="*"
             element={
